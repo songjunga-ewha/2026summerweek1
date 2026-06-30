@@ -1,26 +1,76 @@
 #include <iostream>
+#include "declaration.h" 
+// void passVal(int val)
+// {
+//     val = 20;
+//     std::cout << &val << " " << val << "\n";
+
+// }
+
+// void passRef(int &ref)
+// {
+//     ref = 20;
+//     std::cout << &ref << " " << ref << "\n";
+
+// }
+
+
 int main()
 {
-    int i{1};
-    const int end{10};
-    do 
-    {
-        std::cout << i << ' '; ++i;
-    } while (i <= end);
-    std::cout << std::endl;
+    using namespace songjunga2549023;
 
-    i = 1;
-    while ( i <=end)
-    {
-        std::cout << i << ' '; ++i;
+    student song{ 2549023, 100, 'A'};
+    printStudent(song);
 
-    }    
-    std::cout << std::endl;
+    student park{ inputStudent()};
+    printStudent(park);
+    
+    return 0;
 
-    for (i =1;  i ,=end; ++i)
-        std::cout << i << ' '; ++i;
+
+
+
+    // std::cout << songjunga2549023::addIntegers() << std::endl;
+
+    // int n{10};
+    // std::cout << &n << " " << n << "\n";
+    // passVal(n);
+    // std::cout << &n << " "<< n << "\n";
+    // passRef(n);
+    // std::cout << &n << " "<< n << "\n";
+
+    // using namespace songjunga2549023;
+    // int n{ inputInteger()};
+    // int m{ inputInteger()};
+    // std::cout << n << " + " << m << " = " << addIntegers(n,m) << std::endl;
+    // return 0;
+
 
 }
+
+// #include <iostream>
+// int main()
+// {
+//     int i{1};
+//     const int end{10};
+//     do 
+//     {
+//         std::cout << i << ' '; ++i;
+//     } while (i <= end);
+//     std::cout << std::endl;
+
+//     i = 1;
+//     while ( i <=end)
+//     {
+//         std::cout << i << ' '; ++i;
+
+//     }    
+//     std::cout << std::endl;
+
+//     for (i =1;  i ,=end; ++i)
+//         std::cout << i << ' '; ++i;
+
+// }
 
     // std::cout << "enter 1, 2, or 3";
     // int x {};
@@ -74,6 +124,6 @@ int main()
 
 
 
-    return 0;
-}
+//     return 0;
+// }
 
